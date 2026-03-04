@@ -1,0 +1,65 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.container {
+    position: relative;   
+    background-image: url(header.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100vh;
+}
+.container::after {
+    content: '';
+    position: absolute;
+    inset: 0;   
+    background-color: rgba(0,0,0,0.7);
+
+}
+.header{
+    display: flex;
+    justify-content: space-around;
+    font-size: 20px;
+    padding: 10px;
+}
+.logo a{
+    color: #ff305b;
+    display: block;
+    font-size: 24px;
+    font-weight: 800;
+    padding: 18px 0;
+}
+.header section{
+    width: auto;
+    height: auto;
+}
+.navbar{
+    font-size: 20px;
+    display: flex;
+    justify-content: space-around;
+    gap: 25px;
+    
+}
+.navbar a:hover {
+    color: #ff305b;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.Alex{
+    margin-top: 20%;
+    text-align: center;
+    font-size: 30px;
+    color: white;
+}
+.Alex h1{
+    color: #ff305b;
+}
+.container .header,
+.container .Alex {
+    position: relative;
+    z-index: 2;
+}
